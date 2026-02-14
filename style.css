@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0a0a0a;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+.section {
+    padding: 100px 10%;
+    position: relative;
+}
+
+.dark {
+    background-color: #111;
+}
+
+h1, h2, h3 {
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #00e5ff;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* HERO */
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle at top, #001f2f, #0a0a0a 60%);
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    background: linear-gradient(90deg, #00e5ff, #00bcd4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    opacity: 0.7;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.btn {
+    text-decoration: none;
+    background: #00e5ff;
+    color: #000;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.8);
+}
+
+/* CARDS */
+
+.card {
+    background: #141414;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border: 1px solid #00e5ff;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.2);
+}
+
+/* SKILLS */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.skills span {
+    background: #141414;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    border: 1px solid rgba(0, 229, 255, 0.3);
+    transition: 0.3s ease;
+}
+
+.skills span:hover {
+    background: #00e5ff;
+    color: #000;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #000;
+    border-top: 1px solid rgba(0, 229, 255, 0.2);
+}
